@@ -1,0 +1,22 @@
+# Never commit a raw / unsanitized n8n export — it contains live credential IDs,
+# Google file IDs, webhook IDs and personal data.
+*_raw.json
+*_export.json
+*-unsanitized.json
+*_PRIVATE*
+sanitize.py
+
+# Local n8n / env
+.env
+*.env
+credentials.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
